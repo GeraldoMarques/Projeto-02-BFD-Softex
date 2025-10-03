@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de produto</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 flex flex-col min-h-screen">
+
+
+  <!-- Navbar -->
+  <div class="bg-black text-white text-center text-xl font-bold p-4">
+      Bem-vindo ao sistema de produtos do projeto 02 BFD
+  </div>
+
+  <!-- Menu -->
+  <div class="bg-gray-200 flex justify-center gap-6 py-3 border-b border-gray-400">
+        <a href="index.html" class="text-gray-700 font-semibold hover:text-blue-600">Início</a>
+        <a href="cadastro.html" class="text-gray-700 font-semibold hover:text-blue-600">Cadastrar produto</a>
+        <a href="lista.html" class="text-gray-700 font-semibold hover:text-blue-600">Lista de produtos</a>
+  </div>
+
+  <!-- Conteúdo -->
+  <main class="flex-1 flex flex-col items-center justify-center">
+    <h1 class="text-2xl text-gray-800 font-bold mb-6">Cadastro de produto</h1>
+    <form id="formCadastro" class="bg-white p-6 rounded-lg shadow-md flex flex-col gap-4 w-80">
+      <input type="text" id="nome" placeholder="Nome do Produto" required
+             class="border p-2 rounded w-full focus:outline-none focus:ring-2 focus:ring-blue-400">
+      <input type="number" id="preco" placeholder="Preço" required
+             class="border p-2 rounded w-full focus:outline-none focus:ring-2 focus:ring-blue-400">
+      <button type="submit"
+              class="bg-green-500 text-white font-bold py-2 rounded hover:bg-green-600 transition">
+        Cadastrar
+      </button>
+    </form>
+  </main>
+
+  
+  <footer class="bg-orange-400 text-white text-center py-3 text-sm">
+      Projeto 02 - BFD Softex 2025 por Geraldo Marques
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
